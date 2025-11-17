@@ -1,0 +1,77 @@
+/* This entire file contains unused CSS for coverage analysis demonstration */
+
+.unused-style-1 {
+  background: linear-gradient(45deg, #ff0000, #00ff00);
+  width: 500px;
+  height: 500px;
+}
+
+.unused-style-2 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+}
+
+.unused-animation {
+  animation: unused-spin 2s linear infinite;
+}
+
+@keyframes unused-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.unused-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 20px;
+}
+
+.unused-flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.unused-typography {
+  font-family: 'Comic Sans MS', cursive;
+  font-size: 72px;
+  text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.unused-pseudo::before {
+  content: 'Never used';
+  display: block;
+}
+
+.unused-pseudo::after {
+  content: 'Never used either';
+  display: block;
+}
+
+.unused-media-query {
+  display: block;
+}
+
+@media (min-width: 2000px) {
+  .unused-media-query {
+    display: none;
+  }
+}
+
+.unused-nested .unused-child {
+  color: red;
+}
+
+.unused-nested .unused-child .unused-grandchild {
+  color: blue;
+}
+
