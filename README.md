@@ -191,22 +191,6 @@ Open `.lighthouseci/index.html` in your browser to see the full report.
 | Jank | Heavy animations | FPS < 60 |
 | Unnecessary Re-renders | Components without memoization | Extra render cycles |
 
-## 🛠️ Technologies Used
-
-- **React 18** - UI framework
-- **Vite** - Build tool and dev server
-- **React Router** - Client-side routing
-- **Lodash** - Large library for bundle size demo
-- **Moment.js** - Large library for bundle size demo
-
-## 📚 Learning Resources
-
-- [Lighthouse Documentation](https://developer.chrome.com/docs/lighthouse/overview)
-- [Chrome DevTools Performance](https://developer.chrome.com/docs/devtools/performance/)
-- [React DevTools Profiler](https://react.dev/learn/react-developer-tools)
-- [Web Vitals](https://web.dev/vitals/)
-- [Performance Best Practices](https://web.dev/learn-performance/)
-
 ## 🎯 Workshop Exercises
 
 ### Exercise 1: Lighthouse Audit
