@@ -125,3 +125,21 @@ body.show-hints h2 .workshop-hint {
   display: inline !important;
 }
 
+/* Hide explicit titles, show generic ones by default */
+.workshop-hint-title {
+  display: none !important;
+}
+
+.title-generic {
+  display: inline;
+}
+
+/* When hints are shown, hide generic title and show explicit one */
+body.show-hints .title-generic {
+  display: none !important;
+}
+
+body.show-hints .workshop-hint-title {
+  display: inline !important;
+}
+

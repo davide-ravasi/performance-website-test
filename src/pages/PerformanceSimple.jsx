@@ -48,24 +48,31 @@ function PerformanceSimple() {
   return (
     <div className="performance-simple-page">
       <div className="page-header">
-        <h1 className="page-title">Performance Panel Simple Demo</h1>
+        <h1 className="page-title">Analytics</h1>
         <p className="page-description">
+          View and manage your data and analytics.
+        </p>
+        <p className="page-description workshop-hint">
           This page demonstrates simple performance issues that you can analyze with the Performance Panel.
           Record interactions to see long tasks and high INP values.
         </p>
       </div>
 
       <div className="section">
-        <h2 className="section-title">Issues to Analyze</h2>
+        <h2 className="section-title">
+          Dashboard
+          <span className="workshop-hint"> (Issues to Analyze)</span>
+        </h2>
         
         <div className="card">
           <h3>
-            1. Long Task on Button Click
-            <span className="workshop-hint"> (Record in Performance Panel)</span>
+            <span className="title-generic">Data Processing</span>
+            <span className="workshop-hint workshop-hint-title">1. Long Task on Button Click (Record in Performance Panel)</span>
           </h3>
+          <p>Process your data with a single click.</p>
           <p className="workshop-hint">Click the button below and record in Performance Panel to see a long task.</p>
           <button onClick={handleExpensiveClick}>
-            Run Expensive Computation
+            Process Data
           </button>
           {result && (
             <div className="result">
@@ -81,9 +88,10 @@ function PerformanceSimple() {
 
         <div className="card">
           <h3>
-            2. High INP on Input
-            <span className="workshop-hint"> (Type to see high INP)</span>
+            <span className="title-generic">Product Search</span>
+            <span className="workshop-hint workshop-hint-title">2. High INP on Input (Type to see high INP)</span>
           </h3>
+          <p>Search for products in our catalog.</p>
           <p className="workshop-hint">Type in the search box and record in Performance Panel to see high INP.</p>
           <input
             type="text"
@@ -101,7 +109,7 @@ function PerformanceSimple() {
         </div>
 
         <div className="card">
-          <h3>3. Search Results</h3>
+          <h3>Search Results</h3>
           <div className="search-results">
             {filteredItems.slice(0, 50).map((item, index) => (
               <div key={index} className="result-item">{item}</div>

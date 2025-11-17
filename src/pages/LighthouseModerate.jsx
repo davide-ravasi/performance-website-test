@@ -39,33 +39,41 @@ function LighthouseModerate() {
   return (
     <div className="lighthouse-moderate-page">
       <div className="page-header">
-        <h1 className="page-title">Lighthouse Moderate Demo</h1>
+        <h1 className="page-title">Gallery</h1>
         <p className="page-description">
+          Browse through our collection of images and content.
+        </p>
+        <p className="page-description workshop-hint">
           A more complex page with multiple performance bottlenecks.
           This page demonstrates real-world performance issues that require deeper analysis.
         </p>
       </div>
 
       <div className="section">
-        <h2 className="section-title">Complex Performance Issues</h2>
+        <h2 className="section-title">
+          Gallery
+          <span className="workshop-hint"> (Complex Performance Issues)</span>
+        </h2>
         
         <div className="card">
           <h3>
-            1. Image Gallery with Multiple Large Images
-            <span className="workshop-hint"> (Slow LCP and high bandwidth)</span>
+            <span className="title-generic">Photo Gallery</span>
+            <span className="workshop-hint workshop-hint-title">1. Image Gallery with Multiple Large Images (Slow LCP and high bandwidth)</span>
           </h3>
+          <p>View our collection of high-quality images.</p>
           <p className="workshop-hint">Multiple unoptimized images loading simultaneously, causing slow LCP and high bandwidth usage.</p>
           <ImageGallery />
         </div>
 
         <div className="card">
           <h3>
-            2. Heavy JavaScript Processing
-            <span className="workshop-hint"> (Blocks main thread)</span>
+            <span className="title-generic">Analytics Dashboard</span>
+            <span className="workshop-hint workshop-hint-title">2. Heavy JavaScript Processing (Blocks main thread)</span>
           </h3>
+          <p>View detailed analytics and reports.</p>
           <p className="workshop-hint">Complex data processing with large libraries blocks the main thread.</p>
           {loading ? (
-            <p className="workshop-hint">Processing 50,000 items with lodash and moment.js...</p>
+            <p>Loading data...</p>
           ) : (
             <div>
               <p>Processed {data.length} items</p>
@@ -76,9 +84,10 @@ function LighthouseModerate() {
 
         <div className="card">
           <h3>
-            3. Large JavaScript Bundle
-            <span className="workshop-hint"> (lodash ~70KB, moment.js ~67KB)</span>
+            <span className="title-generic">Advanced Features</span>
+            <span className="workshop-hint workshop-hint-title">3. Large JavaScript Bundle (lodash ~70KB, moment.js ~67KB)</span>
           </h3>
+          <p>Explore our advanced functionality and tools.</p>
           <p className="workshop-hint">Multiple large libraries imported (lodash ~70KB, moment.js ~67KB).</p>
           <p className="workshop-hint">Check the Network tab to see the bundle size.</p>
           <ul className="workshop-hint">
@@ -90,9 +99,10 @@ function LighthouseModerate() {
 
         <div className="card">
           <h3>
-            4. Render-Blocking CSS
-            <span className="workshop-hint"> (Blocks initial render)</span>
+            <span className="title-generic">Styled Content</span>
+            <span className="workshop-hint workshop-hint-title">4. Render-Blocking CSS (Blocks initial render)</span>
           </h3>
+          <p>Beautifully styled content sections.</p>
           <p className="workshop-hint">All styles load synchronously, blocking initial render.</p>
           <div className="complex-layout">
             <div className="layout-box">Box 1</div>
@@ -104,9 +114,10 @@ function LighthouseModerate() {
 
         <div className="card">
           <h3>
-            5. Layout Shifts
-            <span className="workshop-hint"> (Cumulative layout shifts)</span>
+            <span className="title-generic">Dynamic Content</span>
+            <span className="workshop-hint workshop-hint-title">5. Layout Shifts (Cumulative layout shifts)</span>
           </h3>
+          <p>Content that updates dynamically based on your preferences.</p>
           <p className="workshop-hint">Dynamic content loading causes cumulative layout shifts.</p>
           <div className="dynamic-content">
             {loading ? (
@@ -128,9 +139,10 @@ function LighthouseModerate() {
 
         <div className="card">
           <h3>
-            6. No Resource Hints
-            <span className="workshop-hint"> (Missing preload/prefetch)</span>
+            <span className="title-generic">Additional Resources</span>
+            <span className="workshop-hint workshop-hint-title">6. No Resource Hints (Missing preload/prefetch)</span>
           </h3>
+          <p>Access additional resources and information.</p>
           <p className="workshop-hint">Missing preload, prefetch, and preconnect hints for critical resources.</p>
         </div>
       </div>

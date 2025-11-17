@@ -24,20 +24,27 @@ function LighthouseSimple() {
   return (
     <div className="lighthouse-simple-page">
       <div className="page-header">
-        <h1 className="page-title">Lighthouse Simple Demo</h1>
+        <h1 className="page-title">Home</h1>
         <p className="page-description">
+          Welcome to our website. Discover our products and services.
+        </p>
+        <p className="page-description workshop-hint">
           This page contains common performance issues perfect for your first Lighthouse audit.
           Open Lighthouse in DevTools and analyze this page to find: slow LCP, high TBT, CLS issues, and large bundle size.
         </p>
       </div>
 
       <div className="section">
-        <h2 className="section-title">Issues to Find</h2>
+        <h2 className="section-title">
+          Home
+          <span className="workshop-hint"> (Issues to Find)</span>
+        </h2>
         <div className="card">
           <h3>
-            1. Slow LCP (Largest Contentful Paint)
-            <span className="workshop-hint"> (Large unoptimized hero image)</span>
+            <span className="title-generic">Hero Section</span>
+            <span className="workshop-hint workshop-hint-title">1. Slow LCP (Largest Contentful Paint) (Large unoptimized hero image)</span>
           </h3>
+          <p>Welcome to our website. Explore our featured content.</p>
           <p className="workshop-hint">The hero image below is large and unoptimized, causing slow LCP.</p>
           {/* Large unoptimized image - no dimensions, no lazy loading, no modern format */}
           <img 
@@ -49,18 +56,20 @@ function LighthouseSimple() {
 
         <div className="card">
           <h3>
-            2. High TBT (Total Blocking Time)
-            <span className="workshop-hint"> (Heavy synchronous JavaScript)</span>
+            <span className="title-generic">Data Dashboard</span>
+            <span className="workshop-hint workshop-hint-title">2. High TBT (Total Blocking Time) (Heavy synchronous JavaScript)</span>
           </h3>
+          <p>View your analytics and statistics.</p>
           <p className="workshop-hint">Heavy synchronous JavaScript runs on page load, blocking the main thread.</p>
           <HeavyComponent iterations={5000000} />
         </div>
 
         <div className="card">
           <h3>
-            3. CLS (Cumulative Layout Shift)
-            <span className="workshop-hint"> (Images without dimensions)</span>
+            <span className="title-generic">Image Gallery</span>
+            <span className="workshop-hint workshop-hint-title">3. CLS (Cumulative Layout Shift) (Images without dimensions)</span>
           </h3>
+          <p>Browse through our image collection.</p>
           <p className="workshop-hint">Images without dimensions cause layout shifts when they load.</p>
           <div className="image-row">
             <img src="https://picsum.photos/400/300?random=1" alt="Image 1" />
@@ -71,18 +80,20 @@ function LighthouseSimple() {
 
         <div className="card">
           <h3>
-            4. Large Bundle Size
-            <span className="workshop-hint"> (Entire lodash library imported)</span>
+            <span className="title-generic">Features</span>
+            <span className="workshop-hint workshop-hint-title">4. Large Bundle Size (Entire lodash library imported)</span>
           </h3>
+          <p>Discover all the features we offer.</p>
           <p className="workshop-hint">Entire lodash library is imported (check Network tab or bundle analyzer).</p>
           <p className="workshop-hint">Only shuffle and sortBy are used, but the entire library is bundled.</p>
         </div>
 
         <div className="card">
           <h3>
-            5. Render-Blocking Resources
-            <span className="workshop-hint"> (Synchronous CSS and JavaScript)</span>
+            <span className="title-generic">Content Section</span>
+            <span className="workshop-hint workshop-hint-title">5. Render-Blocking Resources (Synchronous CSS and JavaScript)</span>
           </h3>
+          <p>Explore our latest content and updates.</p>
           <p className="workshop-hint">All CSS and JavaScript load synchronously, blocking rendering.</p>
         </div>
       </div>

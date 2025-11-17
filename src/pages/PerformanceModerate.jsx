@@ -89,21 +89,28 @@ function PerformanceModerate() {
   return (
     <div className="performance-moderate-page">
       <div className="page-header">
-        <h1 className="page-title">Performance Panel Moderate Demo</h1>
+        <h1 className="page-title">Dashboard</h1>
         <p className="page-description">
+          Explore our interactive features and tools.
+        </p>
+        <p className="page-description workshop-hint">
           Complex interactions with multiple performance bottlenecks.
           Perfect for deep-dive Performance Panel analysis and React Profiler.
         </p>
       </div>
 
       <div className="section">
-        <h2 className="section-title">Complex Performance Issues</h2>
+        <h2 className="section-title">
+          Features
+          <span className="workshop-hint"> (Complex Performance Issues)</span>
+        </h2>
 
         <div className="card">
           <h3>
-            1. Unnecessary React Re-renders
-            <span className="workshop-hint"> (Use React Profiler to see this)</span>
+            <span className="title-generic">Interactive Counter</span>
+            <span className="workshop-hint workshop-hint-title">1. Unnecessary React Re-renders (Use React Profiler to see this)</span>
           </h3>
+          <p>Use the counter below to track your progress.</p>
           <p className="workshop-hint">Counter component re-renders even when props don't change.</p>
           <Counter value={count} onIncrement={() => setCount(c => c + 1)} />
           <p className="warning-text workshop-hint">
@@ -114,9 +121,10 @@ function PerformanceModerate() {
 
         <div className="card">
           <h3>
-            2. Expensive Component Rendering
-            <span className="workshop-hint"> (Expensive calculations during render)</span>
+            <span className="title-generic">Product Catalog</span>
+            <span className="workshop-hint workshop-hint-title">2. Expensive Component Rendering (Expensive calculations during render)</span>
           </h3>
+          <p>Browse through our product catalog.</p>
           <p className="workshop-hint">This list performs expensive calculations during render.</p>
           <ExpensiveList items={items} />
           <button onClick={() => setItems([...items, { id: items.length, name: `Item ${items.length}` }])}>
@@ -126,30 +134,33 @@ function PerformanceModerate() {
 
         <div className="card">
           <h3>
-            3. Large List with Unoptimized Search
-            <span className="workshop-hint"> (10,000 items filtered synchronously)</span>
+            <span className="title-generic">Search Products</span>
+            <span className="workshop-hint workshop-hint-title">3. Large List with Unoptimized Search (10,000 items filtered synchronously)</span>
           </h3>
+          <p>Search through our product database.</p>
           <p className="workshop-hint">10,000 items filtered synchronously on every keystroke.</p>
           <SlowList />
         </div>
 
         <div className="card">
           <h3>
-            4. Expensive Form Validation
-            <span className="workshop-hint"> (Heavy validation on every keystroke)</span>
+            <span className="title-generic">Contact Form</span>
+            <span className="workshop-hint workshop-hint-title">4. Expensive Form Validation (Heavy validation on every keystroke)</span>
           </h3>
+          <p>Get in touch with us using the form below.</p>
           <p className="workshop-hint">Heavy validation runs on every keystroke, causing high INP.</p>
           <ExpensiveForm />
         </div>
 
         <div className="card">
           <h3>
-            5. Layout Thrashing
-            <span className="workshop-hint"> (Forced reflows in a loop)</span>
+            <span className="title-generic">Dynamic Layout</span>
+            <span className="workshop-hint workshop-hint-title">5. Layout Thrashing (Forced reflows in a loop)</span>
           </h3>
+          <p>Explore our dynamic content layout.</p>
           <p className="workshop-hint">Reading and writing layout properties in a loop causes forced reflows.</p>
           <button onClick={handleLayoutThrash}>
-            Trigger Layout Thrashing
+            Resize Elements
           </button>
           <div className="layout-container">
             {Array.from({ length: 20 }, (_, i) => (
@@ -164,9 +175,10 @@ function PerformanceModerate() {
 
         <div className="card">
           <h3>
-            6. Heavy Animations Causing Jank
-            <span className="workshop-hint"> (Dropped frames during animation)</span>
+            <span className="title-generic">Animated Gallery</span>
+            <span className="workshop-hint workshop-hint-title">6. Heavy Animations Causing Jank (Dropped frames during animation)</span>
           </h3>
+          <p>View our animated content gallery.</p>
           <p className="workshop-hint">Expensive animations running every frame cause dropped frames.</p>
           <button onClick={() => setAnimationRunning(!animationRunning)}>
             {animationRunning ? 'Stop' : 'Start'} Animation
