@@ -1,5 +1,6 @@
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom'
 import Home from './pages/Home'
+import WorkshopOverview from './pages/WorkshopOverview'
 import LighthouseSimple from './pages/LighthouseSimple'
 import LighthouseModerate from './pages/LighthouseModerate'
 import PerformanceSimple from './pages/PerformanceSimple'
@@ -18,7 +19,7 @@ function App() {
         </nav>
         <main className="main-content">
           <Routes>
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<WorkshopOverview />} />
             <Route path="/lighthouse-simple" element={<LighthouseSimple />} />
             <Route path="/lighthouse-moderate" element={<LighthouseModerate />} />
             <Route path="/performance-simple" element={<PerformanceSimple />} />
