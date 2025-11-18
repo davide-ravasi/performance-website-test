@@ -4,6 +4,13 @@ A React + Vite demo application designed for performance analysis workshops. Thi
 
 ## 🚀 Quick Start
 
+### Clone the Repository
+
+```bash
+git clone https://github.com/davide-ravasi/performance-website-test.git
+cd performance-website-test
+```
+
 ### Prerequisites
 
 - Node.js 18+ and npm
@@ -30,7 +37,7 @@ npm run build
 npm run preview
 ```
 
-The preview server will run at `http://localhost:4173` (used by Lighthouse CI)
+The preview server will run at `http://localhost:4173`
 
 ## 📄 Demo Pages
 
@@ -134,10 +141,6 @@ Complex interactions with multiple performance bottlenecks.
 5. Reload the page
 6. Review unused CSS in the coverage report
 
-**Unused CSS locations:**
-- `src/styles/unused.css` - Entire file is unused
-- `src/App.css` - Contains unused classes (unused-class-1, unused-class-2, etc.)
-
 ## 🧪 Lighthouse CI Setup
 
 ### Install Lighthouse CI
@@ -169,57 +172,6 @@ url: [
 
 Open `.lighthouseci/index.html` in your browser to see the full report.
 
-## 📊 Expected Performance Issues
-
-### Lighthouse Issues
-
-| Issue | Location | Impact |
-|-------|----------|--------|
-| Slow LCP | Large hero images | LCP > 2.5s |
-| High TBT | HeavyComponent, synchronous JS | TBT > 200ms |
-| CLS | Images without dimensions | CLS > 0.1 |
-| Large Bundle | lodash, moment.js imports | Bundle > 2MB |
-| Render-blocking | Synchronous CSS/JS | Delayed FCP |
-
-### Performance Panel Issues
-
-| Issue | Location | Impact |
-|-------|----------|--------|
-| Long Tasks | Expensive click handlers | Tasks > 50ms |
-| High INP | Unoptimized search/forms | INP > 200ms |
-| Layout Thrashing | Reading/writing layout properties | Multiple reflows |
-| Jank | Heavy animations | FPS < 60 |
-| Unnecessary Re-renders | Components without memoization | Extra render cycles |
-
-## 🎯 Workshop Exercises
-
-### Exercise 1: Lighthouse Audit
-1. Run Lighthouse on `/lighthouse-simple`
-2. Note your performance score and Core Web Vitals
-3. Identify top 3 opportunities from Insights section
-4. Screenshot your results
-
-### Exercise 2: Performance Panel Analysis
-1. Record a session on `/performance-simple`
-2. Click the expensive button
-3. Type in the search input
-4. Identify long tasks and their call stacks
-5. Find the functions causing bottlenecks
-
-### Exercise 3: React Profiler
-1. Record a session on `/performance-moderate`
-2. Interact with the counter and form
-3. Identify which components re-rendered
-4. Find unnecessary re-renders
-5. Check "Why did this render?" information
-
-### Exercise 4: CSS Coverage
-1. Open Coverage tab
-2. Reload the page
-3. Identify unused CSS
-4. Calculate coverage percentage
-5. Find unused styles in `unused.css` and `App.css`
-
 ## 📝 Notes
 
 - This app is intentionally built with performance issues for educational purposes
@@ -230,8 +182,4 @@ Open `.lighthouseci/index.html` in your browser to see the full report.
 ## 🤝 Contributing
 
 This is a workshop demo application. If you find issues or have suggestions for improvements, please feel free to contribute!
-
----
-
-**Happy Performance Analysis! 🚀**
 
