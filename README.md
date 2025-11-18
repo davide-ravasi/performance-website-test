@@ -145,24 +145,43 @@ Complex interactions with multiple performance bottlenecks.
 
 ### Install Lighthouse CI
 
+**Option 1: Install as dev dependency (Recommended)**
 ```bash
-npm install -g @lhci/cli
+# From the project directory
+npm install
+```
+
+**Option 2: Use npx (No installation needed)**
+```bash
+# Just use npx - no installation required
+npx @lhci/cli autorun
 ```
 
 ### Run Locally
 
 ```bash
-# Build the app
+# From the project directory
+
+# 1. Build the app first
 npm run build
 
-# Run Lighthouse CI
+# 2. Run Lighthouse CI (choose one method):
+
+# Method 1: Using npm script (if installed as dev dependency)
+npm run lighthouse:ci
+
+# Method 2: Using npx (no installation needed)
+npx @lhci/cli autorun
+
+# Method 3: If installed globally
 lhci autorun
 ```
 
-The configuration is in the root `lighthouserc.js` file. Update the URLs to match your demo pages:
+The configuration is in `lighthouserc.cjs` in the project root. Update the URLs to match your demo pages:
 
 ```javascript
 url: [
+  "http://localhost:4173", // Home page
   "http://localhost:4173/lighthouse-simple",
   "http://localhost:4173/lighthouse-moderate",
 ]
@@ -170,7 +189,23 @@ url: [
 
 ### View Results
 
-Open `.lighthouseci/index.html` in your browser to see the full report.
+**Local Reports:**
+After running Lighthouse CI, reports are saved in `.lighthouseci/` directory:
+- HTML reports: `.lighthouseci/lhr-*.html` (one for each run)
+- JSON reports: `.lighthouseci/lhr-*.json` (raw data)
+- Links file: `.lighthouseci/links.json` (contains links to all reports)
+
+To view the reports:
+```bash
+# From the root directory
+# Open the most recent report (PowerShell)
+Start-Process .lighthouseci\*.html | Select-Object -First 1
+
+# Or manually open any .html file in the .lighthouseci folder
+```
+
+**Online Reports (Optional):**
+If you enable upload in `lighthouserc.js`, reports will be uploaded to temporary public storage and URLs will be displayed in the console.
 
 ## 📝 Notes
 
