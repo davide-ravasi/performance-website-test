@@ -48,7 +48,7 @@ function LighthouseSimple() {
           <p className="workshop-hint">The hero image below is large and unoptimized, causing slow LCP.</p>
           {/* Large unoptimized image - no dimensions, no lazy loading, no modern format */}
           <img 
-            src="https://picsum.photos/1600/900?random=hero" 
+            src="https://loremflickr.com/1600/900?random=hero" 
             alt="Hero image"
             className="hero-image"
           />
@@ -72,9 +72,9 @@ function LighthouseSimple() {
           <p>Browse through our image collection.</p>
           <p className="workshop-hint">Images without dimensions cause layout shifts when they load.</p>
           <div className="image-row">
-            <img src="https://picsum.photos/400/300?random=1" alt="Image 1" />
-            <img src="https://picsum.photos/400/300?random=2" alt="Image 2" />
-            <img src="https://picsum.photos/400/300?random=3" alt="Image 3" />
+            <img src="https://loremflickr.com/400/300?random=1" alt="Image 1" />
+            <img src="https://loremflickr.com/400/300?random=2" alt="Image 2" />
+            <img src="https://loremflickr.com/400/300?random=3" alt="Image 3" />
           </div>
         </div>
 

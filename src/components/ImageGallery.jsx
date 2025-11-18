@@ -2,16 +2,16 @@ import { useState } from 'react'
 
 // Large placeholder images - intentionally unoptimized
 const IMAGES = [
-  'https://picsum.photos/1200/800?random=1',
-  'https://picsum.photos/1200/800?random=2',
-  'https://picsum.photos/1200/800?random=3',
-  'https://picsum.photos/1200/800?random=4',
-  'https://picsum.photos/1200/800?random=5',
-  'https://picsum.photos/1200/800?random=6',
-  'https://picsum.photos/1200/800?random=7',
-  'https://picsum.photos/1200/800?random=8',
-  'https://picsum.photos/1200/800?random=9',
-  'https://picsum.photos/1200/800?random=10',
+  'https://loremflickr.com/1200/800?random=1',
+  'https://loremflickr.com/1200/800?random=2',
+  'https://loremflickr.com/1200/800?random=3',
+  'https://loremflickr.com/1200/800?random=4',
+  'https://loremflickr.com/1200/800?random=5',
+  'https://loremflickr.com/1200/800?random=6',
+  'https://loremflickr.com/1200/800?random=7',
+  'https://loremflickr.com/1200/800?random=8',
+  'https://loremflickr.com/1200/800?random=9',
+  'https://loremflickr.com/1200/800?random=10',
 ]
 
 function ImageGallery() {
